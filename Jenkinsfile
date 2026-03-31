@@ -16,7 +16,7 @@ pipeline {
 
         stage('Check') {
             steps {
-                git branch: 'main', url: 'https://github.com/Amir-noori-github/ShoppingCart-v2.git'
+                git branch: 'main', url: 'https://github.com/Amir-noori-github/ShoppingCart_v2.git'
             }
         }
 
